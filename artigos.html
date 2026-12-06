@@ -4,10 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Artigos · Desiree Santos</title>
-  <meta name="description" content="Todos os artigos de Desiree Santos sobre liderança, inovação e tecnologia.">
+  <meta name="description" content="Artigos de Desiree Santos sobre liderança, inovação e tecnologia.">
+  <meta property="og:title" content="Artigos · Desiree Santos">
+  <meta property="og:description" content="Artigos de Desiree Santos sobre liderança, inovação e tecnologia.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/capa-padrao.svg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -17,10 +22,8 @@
       <a href="index.html" class="logo">Desiree Santos</a>
       <nav class="nav" aria-label="Principal">
         <a href="index.html#sobre">Sobre</a>
-        <a href="artigos.html">Artigos</a>
         <a href="index.html#pilares">Temas</a>
-        <a href="index.html#contato">Contato</a>
-        <a href="index.html#newsletter" class="btn btn-claro">Newsletter gratuita</a>
+        <a href="artigos.html" class="btn btn-claro">Artigos</a>
       </nav>
     </div>
   </header>
@@ -38,6 +41,30 @@
     <section class="secao">
       <div class="container">
         <div class="grade-posts">
+          <a class="card-post" href="artigos/quando-os-dois-lados-olharam-para-o-mesmo-problema.html">
+            <img src="img/capa-quadro-branco.svg" alt="">
+            <div>
+              <span class="meta">Dezembro de 2026 · Liderança</span>
+              <h3>Quando os dois lados olharam para o mesmo problema</h3>
+              <span class="mais">Continuar lendo →</span>
+            </div>
+          </a>
+          <a class="card-post" href="artigos/mesma-ia-dois-times-dois-resultados.html">
+            <img src="img/capa-dois-times.svg" alt="">
+            <div>
+              <span class="meta">Dezembro de 2026 · IA &amp; Times</span>
+              <h3>Mesma IA, dois times, dois resultados</h3>
+              <span class="mais">Continuar lendo →</span>
+            </div>
+          </a>
+          <a class="card-post" href="artigos/antes-de-qualquer-algoritmo-existe-uma-pessoa.html">
+            <img src="img/capa-pessoas-e-ia.svg" alt="">
+            <div>
+              <span class="meta">Dezembro de 2026 · IA &amp; Pessoas</span>
+              <h3>Antes de qualquer algoritmo, existe uma pessoa</h3>
+              <span class="mais">Continuar lendo →</span>
+            </div>
+          </a>
           <a class="card-post" href="artigos/onde-comprar-arduino-e-componentes-eletronicos.html">
             <img src="img/capa-padrao.svg" alt="">
             <div>
@@ -78,14 +105,13 @@
   <footer class="footer" id="contato">
     <div class="container">
       <span class="logo">Desiree Santos</span>
-      <nav aria-label="Redes sociais">
-        <a href="https://www.linkedin.com/in/[SEU-USUARIO]">LinkedIn</a>
-        <a href="https://www.instagram.com/[SEU-USUARIO]">Instagram</a>
-        <a href="https://www.youtube.com/@[SEU-USUARIO]">YouTube</a>
-        <a href="mailto:[SEU-EMAIL]">E-mail</a>
+      <nav aria-label="Rodapé">
+        <a href="index.html#sobre">Sobre</a>
+        <a href="artigos.html">Artigos</a>
       </nav>
-      <span>© 2026 Desiree Santos</span>
+      <span>© <span id="ano">2026</span> Desiree Santos</span>
     </div>
   </footer>
+  <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
 </body>
 </html>
