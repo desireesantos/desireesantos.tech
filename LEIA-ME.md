@@ -1,34 +1,29 @@
-# Meu site pessoal — guia rápido
+# Site pessoal de Desiree Santos — guia rápido
 
 ## O que tem aqui
-- `index.html` — página inicial (foto, artigos recentes, pilares, sobre, newsletter)
+- `index.html` — página inicial (foto, artigos recentes, temas, sobre)
 - `artigos.html` — lista com todos os artigos
-- `artigos/exemplo-de-artigo.html` — modelo de post (copie para criar novos)
+- `artigos/` — uma página por artigo (`exemplo-de-artigo.html` é o modelo para novos)
 - `css/style.css` — visual do site (cores no topo do arquivo)
 - `img/` — fotos e imagens
 
-## 1. Personalizar
-Substitua tudo que está entre colchetes, como `[SEU NOME]`, `[SEU CARGO]` e `[EMPRESA]`.
-Ou mande essas informações para o Claude, que ele preenche para você.
+## Publicação
+O site está no Cloudflare Pages, ligado a este repositório do GitHub. Todo commit na
+branch `main` é publicado automaticamente em poucos minutos.
 
-**Sua foto:** coloque `foto-perfil.jpg` (meio corpo, fundo neutro, vertical) dentro de `img/`.
-No `index.html`, troque `img/foto-perfil.svg` por `img/foto-perfil.jpg`.
-Faça o mesmo com `foto-sobre.jpg`.
-
-## 2. Publicar de graça (Netlify, cerca de 2 minutos)
-1. Acesse **app.netlify.com/drop** e crie uma conta gratuita.
-2. Arraste a pasta `meu-site` inteira para a página.
-3. Pronto: o site fica no ar com um endereço do tipo `nome-aleatorio.netlify.app`.
-4. Em *Site settings → Change site name*, escolha um nome melhor, como `seunome.netlify.app`.
-5. **Domínio próprio (opcional):** compre `seunome.com.br` no Registro.br (cerca de R$40 por ano) e conecte em *Domain management*.
-
-**Newsletter:** os formulários já funcionam no Netlify. Os e-mails cadastrados aparecem em *Forms* no painel.
-
-## 3. Publicar um novo artigo
-1. Copie `artigos/exemplo-de-artigo.html` e renomeie, por exemplo `artigos/lideranca-na-era-da-ia.html` (sem acentos nem espaços).
+## Publicar um novo artigo
+1. Copie `artigos/exemplo-de-artigo.html` e renomeie, por exemplo `artigos/meu-novo-artigo.html` (sem acentos nem espaços).
 2. Troque título, data, tema e texto.
 3. Adicione um card do artigo no início da lista em `artigos.html`.
 4. Atualize os 3 cards de "Artigos recentes" no `index.html`.
-5. Arraste a pasta de novo no Netlify, em *Deploys*.
+5. Faça o commit no GitHub.
 
-**Mais fácil:** mande o texto do artigo para o Claude. Ele cria a página, atualiza as listas e devolve a pasta pronta para arrastar.
+## Trocar fotos
+- `img/foto-perfil.jpg` — foto do topo da página inicial (vertical, 1000 px de largura).
+- `img/foto-sobre.jpg` — foto quadrada da seção "Sobre".
+- `img/og-desiree.jpg` — imagem que aparece quando o link é compartilhado (1200 x 630 px).
+
+## Ao registrar um domínio próprio
+As páginas de artigo usam o endereço `https://desireesantos-tech.pages.dev` nas tags
+`og:image` e `og:url` (prévia de links no LinkedIn). Troque pelo novo endereço em todos os
+arquivos de `artigos/` e no `index.html`.

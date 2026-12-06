@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Desiree Santos · Liderança, Inovação e Tecnologia</title>
-  <meta name="description" content="Desiree Santos, [SEU CARGO]. Artigos sobre liderança, inovação e tecnologia.">
+  <meta name="description" content="Desiree Santos, engenheira e líder de times de tecnologia. Artigos sobre liderança, inteligência artificial e decisões com pessoas.">
   <meta property="og:title" content="Desiree Santos · Liderança, Inovação e Tecnologia">
-  <meta property="og:description" content="Artigos sobre liderança, inovação e tecnologia.">
-  <meta property="og:image" content="img/foto-perfil.svg">
+  <meta property="og:description" content="Engenheira e líder de times de tecnologia. Artigos sobre liderança, inteligência artificial e decisões com pessoas.">
+  <meta property="og:url" content="https://desireesantos-tech.pages.dev/">
+  <meta property="og:image" content="https://desireesantos-tech.pages.dev/img/og-desiree.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
@@ -22,8 +23,6 @@
         <a href="#sobre">Sobre</a>
         <a href="artigos.html">Artigos</a>
         <a href="#pilares">Temas</a>
-        <a href="#contato">Contato</a>
-        <a href="#newsletter" class="btn btn-claro">Newsletter gratuita</a>
       </nav>
     </div>
   </header>
@@ -31,34 +30,68 @@
   <main>
     <!-- HERO: sua foto + posicionamento -->
     <section class="hero">
+      <svg class="hero-rede" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g stroke="#F6A55C" stroke-opacity=".35" stroke-width="1" fill="none">
+          <path d="M60 120 L220 60 L380 150 L520 80 L700 170 L860 90 L1040 160 L1160 70"/>
+          <path d="M120 360 L300 280 L460 380 L640 300 L820 400 L1000 320 L1180 410"/>
+          <path d="M220 60 L300 280 M380 150 L460 380 M520 80 L640 300 M700 170 L820 400 M860 90 L1000 320 M1040 160 L1180 410"/>
+          <path d="M60 120 L120 360 M300 280 L380 150 M640 300 L700 170 M1000 320 L1040 160"/>
+        </g>
+        <g fill="#F6A55C" fill-opacity=".7">
+          <circle cx="60" cy="120" r="4"/><circle cx="220" cy="60" r="5"/><circle cx="380" cy="150" r="4"/><circle cx="520" cy="80" r="5"/>
+          <circle cx="700" cy="170" r="4"/><circle cx="860" cy="90" r="5"/><circle cx="1040" cy="160" r="4"/><circle cx="1160" cy="70" r="5"/>
+          <circle cx="120" cy="360" r="5"/><circle cx="300" cy="280" r="4"/><circle cx="460" cy="380" r="5"/><circle cx="640" cy="300" r="4"/>
+          <circle cx="820" cy="400" r="5"/><circle cx="1000" cy="320" r="4"/><circle cx="1180" cy="410" r="5"/>
+        </g>
+      </svg>
       <div class="container">
         <div class="hero-foto">
-          <!-- Troque pela sua foto: img/foto-perfil.jpg (meio corpo, fundo neutro) -->
-          <img src="img/foto-perfil.svg" alt="Foto de Desiree Santos">
+          <img src="img/hero.jpg" alt="Retrato de Desiree Santos, de blazer claro, sentada em uma cadeira em estúdio">
         </div>
         <div class="hero-texto">
-          <div class="eyebrow">Liderança · Inovação · Tecnologia</div>
-          <h1>Construindo o futuro com pessoas e tecnologia.</h1>
-          <p>Sou Desiree Santos, [SEU CARGO] em [EMPRESA]. Escrevo sobre [TEMA 1], [TEMA 2] e o que aprendi liderando times de tecnologia.</p>
-          <form class="form-email" name="newsletter" method="POST" data-netlify="true">
-            <input type="hidden" name="form-name" value="newsletter">
-            <label for="email-topo" class="sr-only">Seu e-mail</label>
-            <input id="email-topo" type="email" name="email" placeholder="Seu e-mail" required>
-            <button type="submit" class="btn btn-claro">Receber artigos</button>
-          </form>
+          <div class="eyebrow">Desiree Santos · Engenheira e líder de tecnologia</div>
+          <h1>Liderança, IA aplicada e inovação com <em>pessoas</em> no centro.</h1>
+          <p>Escrevo sobre como times de tecnologia decidem melhor quando juntam gestão, ciência e inteligência coletiva. A ferramenta acelera; quem decide é o time.</p>
+          <div class="hero-acoes">
+            <a href="artigos.html" class="btn btn-claro">Ler os artigos</a>
+            <a href="#sobre" class="btn btn-fantasma">Conhecer minha história</a>
+          </div>
+          <ul class="hero-eixos" aria-label="Eixos">
+            <li>Liderança</li><li>IA aplicada</li><li>Inovação</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- PROVA SOCIAL -->
-    <section class="prova" aria-label="Onde já atuei">
+
+    <!-- OS TRÊS EIXOS -->
+    <section class="secao eixos" id="pilares">
       <div class="container">
-        <strong>Onde já atuei e palestrei</strong>
-        <span>[EMPRESA 1]</span>
-        <span>[EMPRESA 2]</span>
-        <span>[EVENTO 1]</span>
-        <span>[VEÍCULO DE MÍDIA]</span>
-        <span>[EMPRESA 3]</span>
+        <div class="secao-topo">
+          <h2 class="titulo"><span class="destaque">Onde tudo se encontra.</span>Três eixos, uma só conversa</h2>
+        </div>
+        <div class="eixos-grade">
+          <div class="eixos-diagrama">
+            <svg viewBox="0 0 520 480" role="img" aria-label="Três círculos que se cruzam: Liderança, IA aplicada e Inovação, com Inteligência coletiva no centro">
+              <circle cx="200" cy="185" r="140" fill="#001523" fill-opacity=".88"/>
+              <circle cx="320" cy="185" r="140" fill="#1F6FD1" fill-opacity=".85" style="mix-blend-mode:multiply"/>
+              <circle cx="260" cy="290" r="140" fill="#C4570F" fill-opacity=".88" style="mix-blend-mode:multiply"/>
+              <g font-family="DM Sans, system-ui, sans-serif" font-weight="700" text-anchor="middle" fill="#fff">
+                <text x="140" y="150" font-size="20">Liderança</text>
+                <text x="380" y="150" font-size="20">IA aplicada</text>
+                <text x="260" y="385" font-size="20">Inovação</text>
+                <text x="260" y="222" font-size="14">Inteligência</text>
+                <text x="260" y="240" font-size="14">coletiva</text>
+              </g>
+            </svg>
+          </div>
+          <div class="eixos-lista">
+            <div class="eixo"><h3>Liderança</h3><p>Reunir engenharia, comercial e suporte em torno do mesmo problema, para decidir melhor em conjunto.</p></div>
+            <div class="eixo"><h3>IA aplicada</h3><p>Usar a IA depois de entender o problema e a pessoa, e não antes. A ferramenta acelera; quem decide é o time.</p></div>
+            <div class="eixo"><h3>Inovação</h3><p>Transformar ideias em hipóteses: o que esperamos que mude, como vamos medir e quando revisamos.</p></div>
+            <div class="eixo-final">Gestão + Ciência = <span>Inteligência Coletiva</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -70,45 +103,30 @@
           <a href="artigos.html" class="btn btn-contorno">Ver todos os artigos</a>
         </div>
         <div class="grade-posts">
-          <a class="card-post" href="artigos/onde-comprar-arduino-e-componentes-eletronicos.html">
-            <img src="img/capa-padrao.svg" alt="">
+          <a class="card-post" href="artigos/antes-do-algoritmo-existe-uma-pessoa.html">
+            <img src="img/capa-1.jpg" alt="" loading="lazy">
             <div>
-              <span class="meta">10 de julho de 2016 · Compras</span>
-              <h3>Comprar arduino e componentes eletrônicos</h3>
+              <span class="meta">Dezembro de 2026 · Pessoas &amp; IA</span>
+              <h3>Antes do algoritmo, existe uma pessoa</h3>
               <span class="mais">Continuar lendo →</span>
             </div>
           </a>
-          <a class="card-post" href="artigos/o-que-e-internet-das-coisas.html">
-            <img src="img/artigos/grafico.png" alt="">
+          <a class="card-post" href="artigos/mesma-ia-dois-times-resultados-opostos.html">
+            <img src="img/capa-2.jpg" alt="" loading="lazy">
             <div>
-              <span class="meta">8 de julho de 2016 · IoT</span>
-              <h3>O que é Internet das Coisas</h3>
+              <span class="meta">Dezembro de 2026 · Tecnologia &amp; IA</span>
+              <h3>Dois times, a mesma IA e resultados opostos</h3>
               <span class="mais">Continuar lendo →</span>
             </div>
           </a>
-          <a class="card-post" href="artigos/tecnologias-que-mudam-nossa-vida.html">
-            <img src="img/capa-padrao.svg" alt="">
+          <a class="card-post" href="artigos/gestao-ciencia-inteligencia-coletiva.html">
+            <img src="img/capa-3.jpg" alt="" loading="lazy">
             <div>
-              <span class="meta">26 de junho de 2016 · Tecnologia</span>
-              <h3>Tecnologias que mudam nossa vida</h3>
+              <span class="meta">Dezembro de 2026 · Liderança</span>
+              <h3>Gestão + Ciência = Inteligência Coletiva</h3>
               <span class="mais">Continuar lendo →</span>
             </div>
           </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- PILARES -->
-    <section class="secao" id="pilares" style="padding-top: 0">
-      <div class="container">
-        <div class="secao-topo">
-          <h2 class="titulo"><span class="destaque">Explore por tema.</span>Meus pilares</h2>
-        </div>
-        <div class="grade-pilares">
-          <div class="pilar"><h3>Liderança</h3><p>[Uma frase sobre como você aborda este tema.]</p></div>
-          <div class="pilar"><h3>Inovação</h3><p>[Uma frase sobre como você aborda este tema.]</p></div>
-          <div class="pilar"><h3>Tecnologia &amp; IA</h3><p>[Uma frase sobre como você aborda este tema.]</p></div>
-          <div class="pilar"><h3>Carreira</h3><p>[Uma frase sobre como você aborda este tema.]</p></div>
         </div>
       </div>
     </section>
@@ -117,34 +135,14 @@
     <section class="secao secao-branca" id="sobre">
       <div class="container sobre">
         <div class="sobre-foto">
-          <img src="img/foto-sobre.svg" alt="Desiree Santos palestrando">
+          <img src="img/foto-sobre.jpg" alt="Retrato de Desiree Santos" loading="lazy">
         </div>
         <div class="sobre-texto">
           <h2 class="titulo">Sobre <span style="color: var(--azul)">Desiree Santos</span></h2>
-          <p>[Uma frase que resume sua missão.] [2 a 3 linhas sobre sua trajetória: onde começou, o que construiu, o que move você hoje.]</p>
-          <div class="numeros">
-            <div><strong>[X]+</strong><span>anos em tecnologia</span></div>
-            <div><strong>[X]</strong><span>pessoas lideradas</span></div>
-            <div><strong>[X]</strong><span>palestras e eventos</span></div>
-          </div>
-          <a href="#contato" class="btn btn-contorno">Convide para uma palestra</a>
+          <p>Sou engenheira e cheguei à liderança resolvendo problemas técnicos, até perceber que os mais difíceis envolvem gente. Hoje, meu dia a dia se divide entre times, decisões e muita conversa explicando IA para quem acha que isso não é para si.</p>
+          <p>Meu método é começar pelo problema e pela pessoa, e só depois escolher a ferramenta. Minha missão no mercado de engenharia de software cabe em uma equação: Gestão + Ciência = Inteligência Coletiva.</p>
+          <a href="artigos.html" class="btn btn-contorno">Ler os artigos</a>
         </div>
-      </div>
-    </section>
-
-    <!-- NEWSLETTER -->
-    <section class="newsletter" id="newsletter">
-      <div class="container">
-        <div style="flex: 1 1 460px">
-          <h2>Receba os próximos artigos no seu e-mail.</h2>
-          <p>Um resumo [semanal/mensal] sobre liderança, inovação e tecnologia. Sem spam.</p>
-        </div>
-        <form class="form-email" name="newsletter" method="POST" data-netlify="true">
-          <input type="hidden" name="form-name" value="newsletter">
-          <label for="email" class="sr-only">Seu e-mail</label>
-          <input id="email" type="email" name="email" placeholder="Seu e-mail" required>
-          <button type="submit" class="btn btn-claro">Quero receber</button>
-        </form>
       </div>
     </section>
   </main>
@@ -152,11 +150,9 @@
   <footer class="footer" id="contato">
     <div class="container">
       <span class="logo">Desiree Santos</span>
-      <nav aria-label="Redes sociais">
-        <a href="https://www.linkedin.com/in/[SEU-USUARIO]">LinkedIn</a>
-        <a href="https://www.instagram.com/[SEU-USUARIO]">Instagram</a>
-        <a href="https://www.youtube.com/@[SEU-USUARIO]">YouTube</a>
-        <a href="mailto:[SEU-EMAIL]">E-mail</a>
+      <nav aria-label="Rodapé">
+        <a href="index.html">Início</a>
+        <a href="artigos.html">Artigos</a>
       </nav>
       <span>© <span id="ano">2026</span> Desiree Santos</span>
     </div>
