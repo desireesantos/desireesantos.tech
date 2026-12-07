@@ -24,6 +24,6 @@ branch `main` é publicado automaticamente em poucos minutos.
 - `img/og-desiree.jpg` — imagem que aparece quando o link é compartilhado (1200 x 630 px).
 
 ## Ao registrar um domínio próprio
-As páginas de artigo usam o endereço `https://desireesantos-tech.pages.dev` nas tags
+As páginas de artigo usam o endereço `https://desireesantos.tech` nas tags
 `og:image` e `og:url` (prévia de links no LinkedIn). Troque pelo novo endereço em todos os
 arquivos de `artigos/` e no `index.html`.
