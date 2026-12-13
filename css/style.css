@@ -173,3 +173,14 @@ a:hover { color: var(--azul); }
   .artigo-corpo { font-size: 18px; padding: 48px 16px 72px; }
   .artigo-capa { padding: 0 16px; }
 }
+
+/* ---------- Redes sociais (LinkedIn e Instagram) ---------- */
+.social { display: flex; flex-wrap: wrap; gap: 12px; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; transition: background .2s, color .2s, border-color .2s; }
+.social svg { width: 20px; height: 20px; }
+.social-hero a, .social-rodape a { border: 1px solid rgba(255,255,255,.28); color: #E6EDF2; }
+.social-hero a:hover, .social-rodape a:hover { background: var(--azul-claro); border-color: var(--azul-claro); color: var(--marinho); }
+.social-sobre a { border: 1px solid var(--marinho); color: var(--marinho); }
+.social-sobre a:hover { background: var(--marinho); color: var(--branco); }
+.social-rodape a { width: 40px; height: 40px; }
+.social-rodape svg { width: 18px; height: 18px; }
