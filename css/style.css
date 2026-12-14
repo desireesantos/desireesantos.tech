@@ -184,3 +184,9 @@ a:hover { color: var(--azul); }
 .social-sobre a:hover { background: var(--marinho); color: var(--branco); }
 .social-rodape a { width: 40px; height: 40px; }
 .social-rodape svg { width: 18px; height: 18px; }
+
+/* ---------- Fotos com legenda dentro do artigo ---------- */
+.artigo-corpo .figura { margin: 40px auto; }
+.artigo-corpo .figura img { width: 100%; margin: 0; }
+.artigo-corpo .figura-retrato { max-width: 440px; }
+.artigo-corpo figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--texto-suave); text-align: center; }
