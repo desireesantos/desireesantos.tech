@@ -1,0 +1,10 @@
+<!-- Selo do Método GCI (guardado para uso futuro). Versão para fundo escuro: anel e centro #F6A55C, letras do centro #001523.
+     Para fundo claro: troque #F6A55C por #C4570F e as letras do centro por #FFFFFF. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Selo Método GCI: Gestão + Ciência = Inteligência Coletiva">
+  <defs><path id="anel" d="M60 60 m-45 0 a45 45 0 1 1 90 0 a45 45 0 1 1 -90 0"/></defs>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#F6A55C" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="31" fill="#F6A55C"/>
+  <text font-family="DM Sans, system-ui, sans-serif" font-size="9.2" font-weight="600" fill="#F6A55C" textLength="280" lengthAdjust="spacing"><textPath href="#anel">GESTÃO + CIÊNCIA = INTELIGÊNCIA COLETIVA •</textPath></text>
+  <text x="60" y="58" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="7" font-weight="600" letter-spacing="1.5" fill="#001523">MÉTODO</text>
+  <text x="60" y="76" text-anchor="middle" font-family="DM Sans, system-ui, sans-serif" font-size="19" font-weight="700" letter-spacing="1" fill="#001523">GCI</text>
+</svg>
