@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261216f">
+  <link rel="stylesheet" href="css/style.css?v=20261216l">
 </head>
 <body>
 
@@ -168,6 +168,21 @@
       <span>© <span id="ano">2026</span> Desiree Santos</span>
     </div>
   </footer>
+
+  <!-- Selo fixo do Método GCI (teste) -->
+  <a href="#pilares" class="selo-fixo" aria-label="Método GCI: Gestão + Ciência = Inteligência Coletiva">
+    <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+      <defs><path id="anel-gci" d="M60 60 m-45 0 a45 45 0 1 1 90 0 a45 45 0 1 1 -90 0"/></defs>
+      <circle cx="60" cy="60" r="59" fill="#001523"/>
+      <g class="selo-anel">
+        <circle cx="60" cy="60" r="56" fill="none" stroke="#F6A55C" stroke-width="1.5"/>
+        <text font-size="9.2" font-weight="600" fill="#F6A55C" textLength="280" lengthAdjust="spacing"><textPath href="#anel-gci">GESTÃO + CIÊNCIA = INTELIGÊNCIA COLETIVA •</textPath></text>
+      </g>
+      <circle cx="60" cy="60" r="31" fill="#F6A55C"/>
+      <text x="60" y="55" text-anchor="middle" font-size="7" font-weight="600" letter-spacing="1.5" fill="#001523">MÉTODO</text>
+      <text x="60" y="72" text-anchor="middle" font-size="19" font-weight="700" letter-spacing="1" fill="#001523">GCI</text>
+    </svg>
+  </a>
 
   <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
 </body>

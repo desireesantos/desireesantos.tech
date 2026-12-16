@@ -16,6 +16,9 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+/* Esconde a barra de rolagem da lateral; a página continua rolando normalmente */
+html { scrollbar-width: none; overflow-x: hidden; }
+html::-webkit-scrollbar { display: none; }
 body {
   margin: 0;
   background: var(--fundo);
@@ -80,6 +83,13 @@ a:hover { color: var(--azul); }
 
 /* ---------- Os três eixos ---------- */
 .eixos { background: var(--branco); }
+.secao.eixos { padding-top: 80px; }
+/* Topo ocupa quase a tela toda no computador; sobra só uma faixa branca embaixo */
+@media (min-width: 901px) {
+  .hero { display: flex; min-height: max(620px, calc(100vh - 85px - 40px)); min-height: max(620px, calc(100svh - 85px - 40px)); }
+  .hero > .container { width: 100%; }
+  .hero-texto { align-self: center; padding-bottom: 40px; }
+}
 .eixos-grade { display: flex; flex-wrap: wrap; align-items: center; gap: 64px; }
 .eixos-diagrama { flex: 1 1 380px; max-width: 520px; margin: 0 auto; }
 .eixos-diagrama svg { width: 100%; height: auto; display: block; }
@@ -101,7 +111,7 @@ a:hover { color: var(--azul); }
 .prova strong { color: var(--texto); }
 
 /* ---------- Seções ---------- */
-.secao { padding: 112px 0; }
+.secao { padding: 88px 0; }
 .secao-branca { background: var(--branco); }
 .secao-topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 48px; }
 .titulo { margin: 0; font-weight: 600; font-size: clamp(36px, 4.5vw, 56px); line-height: 1.05; letter-spacing: -1.5px; }
@@ -243,3 +253,14 @@ a:hover { color: var(--azul); }
   .contato-foto { flex-basis: 140px; }
   .contato-foto img { width: 140px; height: 140px; }
 }
+
+/* ---------- Selo fixo do Método GCI ---------- */
+.selo-fixo { position: fixed; right: calc(24px + env(safe-area-inset-right, 0px)); bottom: calc(64px + env(safe-area-inset-bottom, 0px)); z-index: 20; width: 96px; height: 96px; border-radius: 50%; box-shadow: 0 10px 30px rgba(0,21,35,.35); transition: transform .2s ease; }
+.selo-fixo:hover { transform: scale(1.06); }
+.selo-fixo:focus-visible { outline: 2px solid var(--azul-claro); outline-offset: 4px; }
+.selo-fixo svg { display: block; width: 100%; height: 100%; }
+.selo-fixo text { font-family: var(--fonte); }
+.selo-anel { transform-origin: 60px 60px; animation: selo-girar 24s linear infinite; }
+@keyframes selo-girar { to { transform: rotate(360deg); } }
+@media (max-width: 640px) { .selo-fixo { width: 72px; height: 72px; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); } }
+@media (prefers-reduced-motion: reduce) { .selo-anel { animation: none; } }
