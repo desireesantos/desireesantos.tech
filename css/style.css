@@ -193,9 +193,9 @@ a:hover { color: var(--azul); }
 
 /* ---------- Página de contatos ---------- */
 .nav a[aria-current="page"] { color: var(--azul-claro); }
-.contato { display: flex; flex-wrap: wrap; gap: 72px; align-items: center; }
-.contato-foto { flex: 1 1 320px; max-width: 440px; margin: 0 auto; }
-.contato-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 32px; }
+.contato { display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start; max-width: 960px; }
+.contato-foto { flex: 0 0 220px; }
+.contato-foto img { width: 220px; height: 220px; object-fit: cover; object-position: center 20%; border-radius: 50%; }
 .contato-texto { flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
 .contato-texto > p { margin: 0; font-size: 19px; line-height: 1.7; color: #22313D; }
 .form-contato { width: 100%; max-width: 600px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
@@ -209,3 +209,8 @@ a:hover { color: var(--azul); }
 .form-contato textarea:focus { outline: 2px solid var(--azul); outline-offset: 1px; }
 .contato-aviso { margin: 0; font-size: 15px; color: var(--texto-suave); }
 .contato-aviso:empty { display: none; }
+@media (max-width: 640px) {
+  .contato { gap: 32px; }
+  .contato-foto { flex-basis: 140px; }
+  .contato-foto img { width: 140px; height: 140px; }
+}
