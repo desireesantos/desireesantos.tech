@@ -190,3 +190,22 @@ a:hover { color: var(--azul); }
 .artigo-corpo .figura img { width: 100%; margin: 0; }
 .artigo-corpo .figura-retrato { max-width: 440px; }
 .artigo-corpo figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--texto-suave); text-align: center; }
+
+/* ---------- Página de contatos ---------- */
+.nav a[aria-current="page"] { color: var(--azul-claro); }
+.contato { display: flex; flex-wrap: wrap; gap: 72px; align-items: center; }
+.contato-foto { flex: 1 1 320px; max-width: 440px; margin: 0 auto; }
+.contato-foto img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 32px; }
+.contato-texto { flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; }
+.contato-texto > p { margin: 0; font-size: 19px; line-height: 1.7; color: #22313D; }
+.form-contato { width: 100%; max-width: 600px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
+.campo { width: 100%; display: flex; flex-direction: column; gap: 8px; }
+.campo-rotulo { font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--texto-suave); }
+.campo-para { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 12px 20px; border-radius: 16px; background: var(--fundo); border: 1px solid var(--linha); font-size: 18px; font-weight: 600; }
+.campo-para span { user-select: all; overflow-wrap: anywhere; }
+.btn-copiar { min-height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--marinho); background: transparent; color: var(--marinho); font-family: var(--fonte); font-size: 14px; font-weight: 600; cursor: pointer; }
+.btn-copiar:hover { background: var(--marinho); color: var(--branco); }
+.form-contato textarea { width: 100%; min-height: 180px; padding: 16px 20px; border-radius: 16px; border: 1px solid #CFC7C7; background: var(--branco); font-family: var(--fonte); font-size: 17px; line-height: 1.6; color: var(--texto); resize: vertical; }
+.form-contato textarea:focus { outline: 2px solid var(--azul); outline-offset: 1px; }
+.contato-aviso { margin: 0; font-size: 15px; color: var(--texto-suave); }
+.contato-aviso:empty { display: none; }

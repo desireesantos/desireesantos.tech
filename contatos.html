@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatos · Desiree Santos</title>
+  <meta name="description" content="Fale com Desiree Santos: envie uma mensagem para contato@desireesantos.tech.">
+  <meta property="og:title" content="Contatos · Desiree Santos">
+  <meta property="og:description" content="Fale com Desiree Santos sobre liderança, IA aplicada e inovação.">
+  <meta property="og:url" content="https://desireesantos.tech/contatos.html">
+  <meta property="og:image" content="https://desireesantos.tech/img/og-desiree.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Desiree Santos</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html#sobre">Sobre</a>
+        <a href="artigos.html">Artigos</a>
+        <a href="index.html#pilares">Temas</a>
+        <a href="contatos.html" aria-current="page">Contatos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="secao secao-branca">
+      <div class="container contato">
+        <div class="contato-foto">
+          <img src="img/foto-perfil.jpg" alt="Retrato de Desiree Santos, de roupa laranja, segurando um tablet ao lado de uma janela">
+        </div>
+
+        <div class="contato-texto">
+          <h1 class="titulo"><span class="destaque">Vamos conversar.</span>Contatos</h1>
+          <p>Escreva sua mensagem abaixo. Ela vai direto para o meu e-mail.</p>
+
+          <!-- O envio abre o programa de e-mail de quem escreve, já com a mensagem preenchida. -->
+          <form class="form-contato" id="form-contato">
+            <div class="campo">
+              <span class="campo-rotulo" id="rotulo-para">Para</span>
+              <div class="campo-para" aria-labelledby="rotulo-para">
+                <span id="email-destino">contato@desireesantos.tech</span>
+                <button type="button" class="btn-copiar" id="btn-copiar">Copiar</button>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label class="campo-rotulo" for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="7" required placeholder="Escreva aqui sua mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-claro">Enviar mensagem</button>
+            <p class="contato-aviso" id="contato-aviso" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="social social-sobre">
+            <a href="https://www.linkedin.com/in/desiree-santos/" target="_blank" rel="noopener" aria-label="LinkedIn de Desiree Santos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+            <a href="https://www.instagram.com/desireesantos3/" target="_blank" rel="noopener" aria-label="Instagram de Desiree Santos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="container">
+      <span class="logo">Desiree Santos</span>
+      <nav aria-label="Rodapé">
+        <a href="index.html">Início</a>
+        <a href="artigos.html">Artigos</a>
+        <a href="contatos.html">Contatos</a>
+      </nav>
+      <div class="social social-rodape">
+        <a href="https://www.linkedin.com/in/desiree-santos/" target="_blank" rel="noopener" aria-label="LinkedIn de Desiree Santos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.instagram.com/desireesantos3/" target="_blank" rel="noopener" aria-label="Instagram de Desiree Santos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg></a>
+      </div>
+      <span>© <span id="ano">2026</span> Desiree Santos</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    var email = 'contato@desireesantos.tech';
+    var aviso = document.getElementById('contato-aviso');
+    var btnCopiar = document.getElementById('btn-copiar');
+
+    btnCopiar.addEventListener('click', function () {
+      function ok() {
+        btnCopiar.textContent = 'Copiado!';
+        setTimeout(function () { btnCopiar.textContent = 'Copiar'; }, 2000);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(ok, function () {
+          aviso.textContent = 'Não foi possível copiar. Selecione o e-mail acima e copie manualmente.';
+        });
+      } else {
+        var r = document.createRange();
+        r.selectNodeContents(document.getElementById('email-destino'));
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        try { document.execCommand('copy'); ok(); } catch (e) {}
+      }
+    });
+
+    document.getElementById('form-contato').addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var texto = document.getElementById('mensagem').value.trim();
+      if (!texto) return;
+      window.location.href = 'mailto:' + email +
+        '?subject=' + encodeURIComponent('Contato pelo site') +
+        '&body=' + encodeURIComponent(texto);
+      aviso.textContent = 'Abrindo seu programa de e-mail com a mensagem pronta. Se nada abrir, copie o endereço acima e envie pelo seu e-mail.';
+    });
+  </script>
+</body>
+</html>
