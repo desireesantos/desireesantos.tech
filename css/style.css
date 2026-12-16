@@ -29,6 +29,10 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
+/* Rodapé sempre no fim da tela, mesmo em páginas curtas */
+body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+body > .header, body > .footer { flex-shrink: 0; }
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--azul); }
@@ -264,3 +268,7 @@ a:hover { color: var(--azul); }
 @keyframes selo-girar { to { transform: rotate(360deg); } }
 @media (max-width: 640px) { .selo-fixo { width: 72px; height: 72px; right: calc(14px + env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); } }
 @media (prefers-reduced-motion: reduce) { .selo-anel { animation: none; } }
+
+/* Páginas curtas (Contato): fundo todo branco e conteúdo centralizado na altura */
+.pagina-branca { background: var(--branco); display: flex; align-items: center; }
+.pagina-branca > section { width: 100%; }
