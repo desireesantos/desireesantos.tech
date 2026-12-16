@@ -67,6 +67,11 @@ a:hover { color: var(--azul); }
 .hero h1 em { font-style: normal; color: var(--azul-claro); }
 .hero p { margin: 0; font-size: 20px; color: #C9D6E0; max-width: 560px; }
 .hero-acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+/* Método GCI: iniciais em laranja e selo */
+.hero p strong { color: var(--branco); font-weight: 600; }
+.hero p b { color: var(--azul-claro); font-weight: 700; font-size: 1.5em; line-height: 0; letter-spacing: -.5px; }
+.selo-metodo { align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(246,165,92,.5); border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--azul-claro); }
+.selo-metodo i { font-style: normal; color: var(--branco); letter-spacing: 3px; }
 .hero-eixos { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .hero-eixos li { border: 1px solid rgba(255,255,255,.28); border-radius: 999px; padding: 8px 18px; font-size: 14px; font-weight: 600; letter-spacing: .4px; color: #E6EDF2; }
 .btn-fantasma { border: 1px solid rgba(255,255,255,.5); color: var(--branco); background: transparent; }
