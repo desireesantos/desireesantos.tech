@@ -14,8 +14,8 @@ branch `main` é publicado automaticamente em poucos minutos.
 ## Publicar um novo artigo
 1. Copie `artigos/exemplo-de-artigo.html` e renomeie, por exemplo `artigos/meu-novo-artigo.html` (sem acentos nem espaços).
 2. Troque título, data, tema e texto.
-3. Adicione um card do artigo no início da lista em `artigos.html`.
-4. Atualize os 3 cards de "Artigos recentes" no `index.html`.
+3. Adicione um card do artigo no início da lista em `artigos.html` (copie um bloco `card-artigo`: tema, data, título e resumo, sem imagem). O primeiro card leva a classe `destaque`; tire essa classe do card que era o primeiro.
+4. Faça o mesmo nos 4 cards de "Artigos recentes" no `index.html` (o destaque e mais 3).
 5. Faça o commit no GitHub.
 
 ## Trocar fotos

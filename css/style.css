@@ -111,6 +111,32 @@ a:hover { color: var(--azul); }
 .card-post:hover h3 { color: var(--azul); }
 .card-post .mais { font-size: 15px; font-weight: 600; color: var(--azul); }
 
+/* ---------- Cards de artigos sem imagem (foco no título) ---------- */
+.grade-artigos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.grade-arquivo { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.grade-arquivo .card-artigo { padding: 28px; }
+.grade-arquivo .card-artigo h3 { font-size: 20px; }
+.grade-arquivo .card-topo { flex-direction: column; gap: 2px; }
+.arquivo-topo { margin: 72px 0 24px; }
+.titulo-arquivo { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -.3px; color: var(--texto-suave); }
+.card-artigo { display: flex; flex-direction: column; gap: 14px; min-width: 0; padding: 32px; border-radius: 20px; background: var(--branco); border: 1px solid var(--linha); transition: transform .2s ease, border-color .2s ease; }
+.card-artigo:hover { transform: translateY(-3px); border-color: var(--azul-claro); color: inherit; }
+.card-artigo .card-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
+.card-artigo .tema { font-size: 13px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: var(--azul); }
+.card-artigo .data { font-size: 14px; color: #5B6B78; }
+.card-artigo h3 { margin: 0; font-size: 24px; line-height: 1.25; font-weight: 600; letter-spacing: -.4px; }
+.card-artigo p { margin: 0; flex: 1; font-size: 16px; color: var(--texto-suave); }
+.card-artigo .mais { font-size: 15px; font-weight: 600; color: var(--azul); }
+.card-artigo.destaque { grid-column: 1 / -1; padding: 48px; background: var(--marinho); border-color: var(--marinho); color: var(--branco); }
+.card-artigo.destaque:hover { color: var(--branco); }
+.card-artigo.destaque h3 { font-size: clamp(30px, 4vw, 46px); line-height: 1.1; letter-spacing: -1.2px; max-width: 18ch; }
+.card-artigo.destaque p { font-size: 18px; color: #C9D6E0; max-width: 60ch; }
+.card-artigo.destaque .tema, .card-artigo.destaque .mais { color: var(--azul-claro); }
+.card-artigo.destaque .data { color: #9FB2C1; }
+@media (max-width: 1000px) { .grade-arquivo { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .grade-artigos { grid-template-columns: minmax(0, 1fr); } .grade-arquivo { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .card-artigo, .card-artigo.destaque { padding: 24px; } .grade-arquivo { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---------- Pilares ---------- */
 .grade-pilares { display: flex; flex-wrap: wrap; gap: 20px; }
 .pilar { flex: 1 1 260px; background: var(--branco); border-radius: 20px; padding: 32px; }
