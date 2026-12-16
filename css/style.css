@@ -174,16 +174,18 @@ a:hover { color: var(--azul); }
   .artigo-capa { padding: 0 16px; }
 }
 
-/* ---------- Redes sociais (LinkedIn e Instagram) ---------- */
-.social { display: flex; flex-wrap: wrap; gap: 12px; }
-.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; transition: background .2s, color .2s, border-color .2s; }
+/* ---------- Redes sociais (LinkedIn e Instagram): só o ícone, sem borda ---------- */
+.social { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; transition: color .2s, transform .2s; }
+.social a:hover { transform: translateY(-1px); }
 .social svg { width: 20px; height: 20px; }
-.social-hero a, .social-rodape a { border: 1px solid rgba(255,255,255,.28); color: #E6EDF2; }
-.social-hero a:hover, .social-rodape a:hover { background: var(--azul-claro); border-color: var(--azul-claro); color: var(--marinho); }
-.social-sobre a { border: 1px solid var(--marinho); color: var(--marinho); }
-.social-sobre a:hover { background: var(--marinho); color: var(--branco); }
-.social-rodape a { width: 40px; height: 40px; }
-.social-rodape svg { width: 18px; height: 18px; }
+.social-topo a, .social-rodape a { color: var(--branco); }
+.social-topo a:hover, .social-rodape a:hover { color: var(--azul-claro); }
+.social-foto { justify-content: center; margin-top: 16px; gap: 8px; }
+.social-foto a { color: var(--marinho); }
+.social-foto a:hover { color: var(--azul); }
+.social-foto svg { width: 24px; height: 24px; }
+.nav-divisor { width: 1px; height: 20px; background: rgba(255,255,255,.25); }
 
 /* ---------- Fotos com legenda dentro do artigo ---------- */
 .artigo-corpo .figura { margin: 40px auto; }
@@ -207,6 +209,7 @@ a:hover { color: var(--azul); }
 .btn-copiar:hover { background: var(--marinho); color: var(--branco); }
 .form-contato textarea { width: 100%; min-height: 180px; padding: 16px 20px; border-radius: 16px; border: 1px solid #CFC7C7; background: var(--branco); font-family: var(--fonte); font-size: 17px; line-height: 1.6; color: var(--texto); resize: vertical; }
 .form-contato textarea:focus { outline: 2px solid var(--azul); outline-offset: 1px; }
+.btn-enviar { align-self: flex-end; }
 .contato-aviso { margin: 0; font-size: 15px; color: var(--texto-suave); }
 .contato-aviso:empty { display: none; }
 @media (max-width: 640px) {
